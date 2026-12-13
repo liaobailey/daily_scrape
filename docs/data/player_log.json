@@ -1223,9 +1223,9 @@
   "4712896": {
     "name": "Noah Clowney",
     "team": "BKN",
-    "games": 47,
+    "games": 48,
     "starts": 41,
-    "total_min": 1334.0,
+    "total_min": 1348.0,
     "dates_started": [
       "2025-11-03",
       "2025-11-05",
@@ -1273,14 +1273,15 @@
   "4432194": {
     "name": "Day'Ron Sharpe",
     "team": "BKN",
-    "games": 51,
-    "starts": 4,
-    "total_min": 943.0,
+    "games": 52,
+    "starts": 5,
+    "total_min": 957.0,
     "dates_started": [
       "2026-01-02",
       "2026-01-04",
       "2026-01-07",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-13"
     ]
   },
   "4397179": {
@@ -1319,9 +1320,9 @@
   "5175643": {
     "name": "Egor Demin",
     "team": "BKN",
-    "games": 46,
+    "games": 47,
     "starts": 39,
-    "total_min": 1148.0,
+    "total_min": 1158.0,
     "dates_started": [
       "2025-11-07",
       "2025-11-09",
@@ -2506,9 +2507,9 @@
   "4395625": {
     "name": "RJ Barrett",
     "team": "TOR",
-    "games": 31,
-    "starts": 31,
-    "total_min": 913.0,
+    "games": 32,
+    "starts": 32,
+    "total_min": 922.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2540,15 +2541,16 @@
       "2026-02-01",
       "2026-02-04",
       "2026-02-08",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-13"
     ]
   },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
-    "games": 55,
-    "starts": 55,
-    "total_min": 1863.0,
+    "games": 56,
+    "starts": 56,
+    "total_min": 1873.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2604,15 +2606,16 @@
       "2026-02-05",
       "2026-02-08",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-13"
     ]
   },
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "games": 23,
-    "starts": 23,
-    "total_min": 559.0,
+    "games": 24,
+    "starts": 24,
+    "total_min": 568.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2636,15 +2639,16 @@
       "2025-12-15",
       "2025-12-21",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-13"
     ]
   },
   "4395724": {
     "name": "Immanuel Quickley",
     "team": "TOR",
-    "games": 53,
-    "starts": 53,
-    "total_min": 1695.0,
+    "games": 54,
+    "starts": 54,
+    "total_min": 1704.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2698,7 +2702,8 @@
       "2026-02-05",
       "2026-02-08",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-13"
     ]
   },
   "4278580": {
@@ -2724,9 +2729,9 @@
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
-    "games": 38,
+    "games": 39,
     "starts": 2,
-    "total_min": 331.0,
+    "total_min": 338.0,
     "dates_started": [
       "2025-11-30",
       "2026-01-14"
@@ -2765,9 +2770,9 @@
   "4432241": {
     "name": "Jamal Shead",
     "team": "TOR",
-    "games": 55,
+    "games": 56,
     "starts": 7,
-    "total_min": 1221.0,
+    "total_min": 1226.0,
     "dates_started": [
       "2025-12-09",
       "2026-01-11",
@@ -2791,9 +2796,9 @@
   "4065804": {
     "name": "Sam Hauser",
     "team": "BOS",
-    "games": 51,
+    "games": 52,
     "starts": 23,
-    "total_min": 1225.0,
+    "total_min": 1238.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2882,9 +2887,9 @@
   "3078576": {
     "name": "Derrick White",
     "team": "BOS",
-    "games": 52,
-    "starts": 52,
-    "total_min": 1780.0,
+    "games": 53,
+    "starts": 53,
+    "total_min": 1797.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -2937,7 +2942,8 @@
       "2026-02-04",
       "2026-02-06",
       "2026-02-08",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-13"
     ]
   },
   "3917376": {
@@ -3095,9 +3101,9 @@
   "4277951": {
     "name": "Luka Garza",
     "team": "BOS",
-    "games": 45,
+    "games": 46,
     "starts": 4,
-    "total_min": 745.0,
+    "total_min": 755.0,
     "dates_started": [
       "2025-11-26",
       "2026-02-04",
@@ -4518,10 +4524,10 @@
   },
   "4397688": {
     "name": "Trey Murphy III",
-    "team": "NO",
-    "games": 52,
-    "starts": 52,
-    "total_min": 1851.0,
+    "team": "BKN",
+    "games": 53,
+    "starts": 53,
+    "total_min": 1866.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -4574,7 +4580,8 @@
       "2026-02-04",
       "2026-02-06",
       "2026-02-09",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-13"
     ]
   },
   "5061589": {
@@ -4595,10 +4602,10 @@
   },
   "4277956": {
     "name": "Jordan Poole",
-    "team": "NO",
-    "games": 28,
+    "team": "BKN",
+    "games": 29,
     "starts": 6,
-    "total_min": 713.0,
+    "total_min": 718.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -7530,10 +7537,10 @@
   },
   "4702384": {
     "name": "Nique Clifford",
-    "team": "SAC",
-    "games": 52,
+    "team": "OKC",
+    "games": 53,
     "starts": 10,
-    "total_min": 1107.0,
+    "total_min": 1110.0,
     "dates_started": [
       "2025-10-22",
       "2025-11-05",
@@ -7669,10 +7676,10 @@
   },
   "4702177": {
     "name": "Keon Ellis",
-    "team": "CLE",
-    "games": 47,
+    "team": "BKN",
+    "games": 48,
     "starts": 5,
-    "total_min": 838.0,
+    "total_min": 846.0,
     "dates_started": [
       "2025-10-26",
       "2025-11-16",
@@ -8026,10 +8033,10 @@
   },
   "3064514": {
     "name": "Julius Randle",
-    "team": "MIN",
-    "games": 56,
-    "starts": 56,
-    "total_min": 1883.0,
+    "team": "BKN",
+    "games": 57,
+    "starts": 57,
+    "total_min": 1900.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -8086,7 +8093,8 @@
       "2026-02-06",
       "2026-02-08",
       "2026-02-09",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-13"
     ]
   },
   "4431671": {
@@ -8348,10 +8356,10 @@
   },
   "3195": {
     "name": "Mike Conley",
-    "team": "MIN",
-    "games": 44,
+    "team": "BOS",
+    "games": 45,
     "starts": 9,
-    "total_min": 815.0,
+    "total_min": 821.0,
     "dates_started": [
       "2025-10-27",
       "2025-10-29",
@@ -8847,9 +8855,9 @@
   "4278073": {
     "name": "Shai Gilgeous-Alexander",
     "team": "OKC",
-    "games": 48,
-    "starts": 48,
-    "total_min": 1588.0,
+    "games": 49,
+    "starts": 49,
+    "total_min": 1600.0,
     "dates_started": [
       "2025-10-23",
       "2025-10-25",
@@ -8898,7 +8906,8 @@
       "2026-01-27",
       "2026-01-29",
       "2026-02-01",
-      "2026-02-03"
+      "2026-02-03",
+      "2026-12-13"
     ]
   },
   "4397020": {
@@ -8981,9 +8990,9 @@
   "4432823": {
     "name": "Jaylin Williams",
     "team": "OKC",
-    "games": 40,
+    "games": 41,
     "starts": 8,
-    "total_min": 780.0,
+    "total_min": 785.0,
     "dates_started": [
       "2025-11-02",
       "2025-12-05",
@@ -9035,9 +9044,9 @@
   "4900671": {
     "name": "Ajay Mitchell",
     "team": "OKC",
-    "games": 42,
-    "starts": 9,
-    "total_min": 1114.0,
+    "games": 43,
+    "starts": 10,
+    "total_min": 1123.0,
     "dates_started": [
       "2025-11-05",
       "2025-11-07",
@@ -9047,7 +9056,8 @@
       "2025-12-02",
       "2025-12-07",
       "2026-01-09",
-      "2026-01-21"
+      "2026-01-21",
+      "2026-12-13"
     ]
   },
   "6430": {
@@ -9766,9 +9776,9 @@
   "4702745": {
     "name": "Amari Williams",
     "team": "BOS",
-    "games": 13,
+    "games": 14,
     "starts": 2,
-    "total_min": 111.0,
+    "total_min": 114.0,
     "dates_started": [
       "2026-01-24",
       "2026-01-28"
@@ -9777,9 +9787,9 @@
   "4593841": {
     "name": "Baylor Scheierman",
     "team": "BOS",
-    "games": 49,
+    "games": 50,
     "starts": 8,
-    "total_min": 706.0,
+    "total_min": 717.0,
     "dates_started": [
       "2026-01-12",
       "2026-01-17",
@@ -9794,9 +9804,9 @@
   "4683689": {
     "name": "Jordan Walsh",
     "team": "BOS",
-    "games": 48,
-    "starts": 20,
-    "total_min": 889.0,
+    "games": 49,
+    "starts": 21,
+    "total_min": 898.0,
     "dates_started": [
       "2025-11-12",
       "2025-11-16",
@@ -9817,15 +9827,16 @@
       "2025-12-26",
       "2025-12-28",
       "2025-12-30",
-      "2026-01-01"
+      "2026-01-01",
+      "2026-12-13"
     ]
   },
   "5175647": {
     "name": "Hugo Gonzalez",
     "team": "BOS",
-    "games": 49,
+    "games": 50,
     "starts": 2,
-    "total_min": 746.0,
+    "total_min": 758.0,
     "dates_started": [
       "2025-10-26",
       "2026-01-10"
@@ -11314,19 +11325,20 @@
   "4397251": {
     "name": "Ron Harper Jr.",
     "team": "BOS",
-    "games": 10,
-    "starts": 1,
-    "total_min": 105.0,
+    "games": 11,
+    "starts": 2,
+    "total_min": 113.0,
     "dates_started": [
-      "2026-02-04"
+      "2026-02-04",
+      "2026-12-13"
     ]
   },
   "4684272": {
     "name": "Ja'Kobe Walter",
     "team": "TOR",
-    "games": 46,
-    "starts": 11,
-    "total_min": 831.0,
+    "games": 47,
+    "starts": 12,
+    "total_min": 840.0,
     "dates_started": [
       "2025-11-24",
       "2025-11-29",
@@ -11338,7 +11350,8 @@
       "2026-01-09",
       "2026-01-11",
       "2026-02-05",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-13"
     ]
   },
   "4395620": {
@@ -11450,10 +11463,12 @@
   "2991350": {
     "name": "Alex Caruso",
     "team": "OKC",
-    "games": 36,
-    "starts": 0,
-    "total_min": 650.0,
-    "dates_started": []
+    "games": 37,
+    "starts": 1,
+    "total_min": 657.0,
+    "dates_started": [
+      "2026-12-13"
+    ]
   },
   "4702785": {
     "name": "Jahmyl Telfort",
@@ -11561,10 +11576,10 @@
   },
   "4351852": {
     "name": "Mitchell Robinson",
-    "team": "NY",
-    "games": 40,
-    "starts": 14,
-    "total_min": 783.0,
+    "team": "BOS",
+    "games": 41,
+    "starts": 15,
+    "total_min": 794.0,
     "dates_started": [
       "2025-10-31",
       "2025-11-02",
@@ -11579,7 +11594,8 @@
       "2025-12-23",
       "2026-01-03",
       "2026-01-05",
-      "2026-02-06"
+      "2026-02-06",
+      "2026-12-13"
     ]
   },
   "4397227": {
@@ -11758,9 +11774,9 @@
   "5107173": {
     "name": "Danny Wolf",
     "team": "BKN",
-    "games": 39,
-    "starts": 8,
-    "total_min": 790.0,
+    "games": 40,
+    "starts": 9,
+    "total_min": 806.0,
     "dates_started": [
       "2026-01-01",
       "2026-01-02",
@@ -11769,7 +11785,8 @@
       "2026-01-29",
       "2026-01-30",
       "2026-02-01",
-      "2026-02-09"
+      "2026-02-09",
+      "2026-12-13"
     ]
   },
   "4565201": {
@@ -11791,11 +11808,12 @@
   "4683778": {
     "name": "Jared McCain",
     "team": "OKC",
-    "games": 41,
-    "starts": 1,
-    "total_min": 697.0,
+    "games": 42,
+    "starts": 2,
+    "total_min": 706.0,
     "dates_started": [
-      "2025-12-23"
+      "2025-12-23",
+      "2026-12-13"
     ]
   },
   "4396907": {
@@ -12402,9 +12420,9 @@
   "3133626": {
     "name": "Kenrich Williams",
     "team": "OKC",
-    "games": 36,
+    "games": 37,
     "starts": 2,
-    "total_min": 579.0,
+    "total_min": 586.0,
     "dates_started": [
       "2026-02-04",
       "2026-02-12"
@@ -12572,9 +12590,9 @@
   "4702656": {
     "name": "Alijah Martin",
     "team": "TOR",
-    "games": 13,
+    "games": 14,
     "starts": 0,
-    "total_min": 97.0,
+    "total_min": 100.0,
     "dates_started": []
   },
   "4411057": {
@@ -12868,9 +12886,9 @@
   "5159925": {
     "name": "Nikola Topic",
     "team": "OKC",
-    "games": 1,
+    "games": 2,
     "starts": 0,
-    "total_min": 12.0,
+    "total_min": 14.0,
     "dates_started": []
   },
   "4396963": {
@@ -13030,11 +13048,65 @@
   "5149115": {
     "name": "Allen Graves",
     "team": "TOR",
-    "games": 1,
+    "games": 2,
     "starts": 1,
-    "total_min": 6.0,
+    "total_min": 13.0,
     "dates_started": [
       "2026-12-01"
     ]
+  },
+  "5101761": {
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "games": 1,
+    "starts": 1,
+    "total_min": 14.0,
+    "dates_started": [
+      "2026-12-13"
+    ]
+  },
+  "5105626": {
+    "name": "Tyler Bilodeau",
+    "team": "BKN",
+    "games": 1,
+    "starts": 0,
+    "total_min": 5.0,
+    "dates_started": []
+  },
+  "4065648": {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "games": 1,
+    "starts": 1,
+    "total_min": 18.0,
+    "dates_started": [
+      "2026-12-13"
+    ]
+  },
+  "5174983": {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "games": 1,
+    "starts": 1,
+    "total_min": 9.0,
+    "dates_started": [
+      "2026-12-13"
+    ]
+  },
+  "5241364": {
+    "name": "Bennett Stirtz",
+    "team": "OKC",
+    "games": 1,
+    "starts": 0,
+    "total_min": 7.0,
+    "dates_started": []
+  },
+  "4432586": {
+    "name": "Nate Bittle",
+    "team": "TOR",
+    "games": 1,
+    "starts": 0,
+    "total_min": 2.0,
+    "dates_started": []
   }
 }
