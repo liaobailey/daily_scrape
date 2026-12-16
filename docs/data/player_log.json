@@ -338,9 +338,9 @@
   "4066328": {
     "name": "Jarrett Allen",
     "team": "CLE",
-    "games": 44,
-    "starts": 44,
-    "total_min": 1200.0,
+    "games": 45,
+    "starts": 45,
+    "total_min": 1212.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -385,15 +385,16 @@
       "2026-02-07",
       "2026-02-09",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-15"
     ]
   },
   "4432158": {
     "name": "Evan Mobley",
     "team": "CLE",
-    "games": 42,
-    "starts": 40,
-    "total_min": 1405.0,
+    "games": 43,
+    "starts": 41,
+    "total_min": 1418.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -434,15 +435,16 @@
       "2026-01-21",
       "2026-01-23",
       "2026-01-24",
-      "2026-01-26"
+      "2026-01-26",
+      "2026-12-15"
     ]
   },
   "3908809": {
     "name": "Donovan Mitchell",
     "team": "CLE",
-    "games": 52,
-    "starts": 52,
-    "total_min": 1744.0,
+    "games": 53,
+    "starts": 53,
+    "total_min": 1757.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -495,15 +497,16 @@
       "2026-02-07",
       "2026-02-09",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-15"
     ]
   },
   "4066757": {
     "name": "Sam Merrill",
     "team": "CLE",
-    "games": 32,
-    "starts": 23,
-    "total_min": 807.0,
+    "games": 33,
+    "starts": 24,
+    "total_min": 817.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -527,15 +530,16 @@
       "2026-02-07",
       "2026-02-09",
       "2026-02-11",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-15"
     ]
   },
   "4683747": {
     "name": "Jaylon Tyson",
     "team": "CLE",
-    "games": 51,
+    "games": 52,
     "starts": 36,
-    "total_min": 1411.0,
+    "total_min": 1418.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -643,9 +647,9 @@
   "5023693": {
     "name": "Tyrese Proctor",
     "team": "CLE",
-    "games": 40,
+    "games": 41,
     "starts": 1,
-    "total_min": 422.0,
+    "total_min": 427.0,
     "dates_started": [
       "2025-12-19"
     ]
@@ -3801,10 +3805,10 @@
   },
   "6440": {
     "name": "Tobias Harris",
-    "team": "DET",
-    "games": 37,
+    "team": "SA",
+    "games": 38,
     "starts": 37,
-    "total_min": 1035.0,
+    "total_min": 1046.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6080,9 +6084,9 @@
   "3992": {
     "name": "James Harden",
     "team": "CLE",
-    "games": 47,
-    "starts": 47,
-    "total_min": 1659.0,
+    "games": 48,
+    "starts": 48,
+    "total_min": 1674.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6130,7 +6134,8 @@
       "2026-01-30",
       "2026-02-07",
       "2026-02-09",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-15"
     ]
   },
   "6580": {
@@ -6726,9 +6731,9 @@
   "6578": {
     "name": "Harrison Barnes",
     "team": "SA",
-    "games": 55,
+    "games": 56,
     "starts": 50,
-    "total_min": 1526.0,
+    "total_min": 1530.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6785,9 +6790,9 @@
   "4592479": {
     "name": "Julian Champagnie",
     "team": "SA",
-    "games": 55,
-    "starts": 40,
-    "total_min": 1530.0,
+    "games": 56,
+    "starts": 41,
+    "total_min": 1541.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6828,15 +6833,16 @@
       "2026-02-05",
       "2026-02-07",
       "2026-02-10",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-15"
     ]
   },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
-    "games": 41,
-    "starts": 31,
-    "total_min": 1186.0,
+    "games": 42,
+    "starts": 32,
+    "total_min": 1196.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6868,15 +6874,16 @@
       "2026-02-05",
       "2026-02-07",
       "2026-02-10",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-15"
     ]
   },
   "4395630": {
     "name": "Devin Vassell",
     "team": "SA",
-    "games": 42,
-    "starts": 40,
-    "total_min": 1296.0,
+    "games": 43,
+    "starts": 41,
+    "total_min": 1311.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6917,15 +6924,16 @@
       "2026-02-05",
       "2026-02-07",
       "2026-02-10",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-15"
     ]
   },
   "4845367": {
     "name": "Stephon Castle",
     "team": "SA",
-    "games": 45,
-    "starts": 44,
-    "total_min": 1362.0,
+    "games": 46,
+    "starts": 45,
+    "total_min": 1378.0,
     "dates_started": [
       "2025-10-22",
       "2025-10-24",
@@ -6970,7 +6978,8 @@
       "2026-02-04",
       "2026-02-07",
       "2026-02-10",
-      "2026-02-11"
+      "2026-02-11",
+      "2026-12-15"
     ]
   },
   "4395723": {
@@ -7000,10 +7009,12 @@
   "5061568": {
     "name": "Carter Bryant",
     "team": "SA",
-    "games": 43,
-    "starts": 0,
-    "total_min": 397.0,
-    "dates_started": []
+    "games": 44,
+    "starts": 1,
+    "total_min": 408.0,
+    "dates_started": [
+      "2026-12-15"
+    ]
   },
   "5177362": {
     "name": "Riley Minix",
@@ -7058,9 +7069,9 @@
   "3134916": {
     "name": "Jordan McLaughlin",
     "team": "SA",
-    "games": 25,
+    "games": 26,
     "starts": 0,
-    "total_min": 154.0,
+    "total_min": 161.0,
     "dates_started": []
   },
   "5037871": {
@@ -9700,9 +9711,9 @@
   "4576087": {
     "name": "Peyton Watson",
     "team": "CLE",
-    "games": 50,
+    "games": 51,
     "starts": 40,
-    "total_min": 1523.0,
+    "total_min": 1534.0,
     "dates_started": [
       "2025-11-08",
       "2025-11-15",
@@ -13063,9 +13074,9 @@
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
-    "games": 1,
+    "games": 2,
     "starts": 0,
-    "total_min": 22.0,
+    "total_min": 29.0,
     "dates_started": []
   },
   "4396993": {
@@ -13238,5 +13249,29 @@
     "dates_started": [
       "2026-12-14"
     ]
+  },
+  "4702134": {
+    "name": "Norchad Omier",
+    "team": "CLE",
+    "games": 1,
+    "starts": 0,
+    "total_min": 8.0,
+    "dates_started": []
+  },
+  "5105809": {
+    "name": "Tarris Reed Jr.",
+    "team": "SA",
+    "games": 1,
+    "starts": 0,
+    "total_min": 11.0,
+    "dates_started": []
+  },
+  "5107968": {
+    "name": "Ja'Kobi Gillespie",
+    "team": "SA",
+    "games": 1,
+    "starts": 0,
+    "total_min": 5.0,
+    "dates_started": []
   }
 }
